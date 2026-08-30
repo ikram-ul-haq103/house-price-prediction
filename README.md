@@ -63,7 +63,6 @@ Created features including:
 ## ▶️ Run
 
 ```bash
-pip install -r requirements.txt
 python house_price_prediction.py
 ```
 
