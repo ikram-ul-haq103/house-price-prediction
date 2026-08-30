@@ -58,7 +58,7 @@ Created features including:
 
 ## 🛠️ Tech Stack
 
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Matplotlib` · `Joblib`
+`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Matplotlib` · `seaborn` · `Joblib`
 
 ## ▶️ Run
 
